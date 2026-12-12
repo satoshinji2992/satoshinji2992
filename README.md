@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/satoshinji2992/autokeeper"><img src="./assets/card-autokeeper.svg?v=aecf7d78b0" width="100%" alt="AutoKeeper: play Call of Cthulhu 7e with an AI keeper, in the terminal or the browser"></a><br>
+  <a href="https://github.com/satoshinji2992/autokeeper"><img src="./assets/card-autokeeper.svg?v=9f402c2016" width="100%" alt="AutoKeeper: play Call of Cthulhu 7e with an AI keeper, in the terminal or the browser"></a><br>
   <a href="https://github.com/satoshinji2992/autokeeper"><img src="./assets/btn-autokeeper-repository.svg?v=4a8333b6c9" width="49%" alt="AutoKeeper repository"></a>
   <a href="https://satoshinji2992.github.io/autokeeper/"><img src="./assets/btn-autokeeper-website.svg?v=e34cdfe9b0" width="49%" alt="AutoKeeper website"></a>
 </p>
@@ -67,7 +67,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/almanac.svg?v=24cbad2747" width="100%" alt="Almanac: a year of contributions, recent activity, languages and the latest AutoKeeper release">
+  <img src="./assets/almanac.svg?v=5edc6e02d2" width="100%" alt="Almanac: a year of contributions, recent activity, languages and the latest AutoKeeper release">
 </p>
 
 <a name="instruments"></a>
@@ -80,7 +80,7 @@
 </p>
 
 <p align="center">
-  <a href="#featured"><img src="./assets/footer.svg?v=0e3cccc7e4" width="100%" alt="Back to top"></a>
+  <a href="#featured"><img src="./assets/footer.svg?v=0aa64b6b49" width="100%" alt="Back to top"></a>
 </p>
 
 <details>
