@@ -67,7 +67,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/almanac.svg?v=03a308259a" width="100%" alt="Almanac: a year of contributions, recent activity, languages and the latest AutoKeeper release">
+  <img src="./assets/almanac.svg?v=30f2bb88cb" width="100%" alt="Almanac: a year of contributions, recent activity, languages and the latest AutoKeeper release">
 </p>
 
 <a name="instruments"></a>
@@ -80,7 +80,7 @@
 </p>
 
 <p align="center">
-  <a href="#featured"><img src="./assets/footer.svg?v=0681b66a2f" width="100%" alt="Back to top"></a>
+  <a href="#featured"><img src="./assets/footer.svg?v=f7661ed3df" width="100%" alt="Back to top"></a>
 </p>
 
 <details>
